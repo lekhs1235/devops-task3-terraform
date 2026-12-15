@@ -1,0 +1,10 @@
+[31m╷[0m[0m
+[31m│[0m [0m[1m[31mError: [0m[0m[1mFailed to load plugin schemas[0m
+[31m│[0m [0m
+[31m│[0m [0m[0mError while loading schemas for plugin components: Failed to obtain
+[31m│[0m [0mprovider schema: Could not load the schema for provider
+[31m│[0m [0mregistry.terraform.io/kreuzwerker/docker: failed to instantiate provider
+[31m│[0m [0m"registry.terraform.io/kreuzwerker/docker" to obtain schema: fork/exec
+[31m│[0m [0m.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.9.0/windows_amd64/terraform-provider-docker_v3.9.0.exe:
+[31m│[0m [0mAn Application Control policy has blocked this file...
+[31m╵[0m[0m
